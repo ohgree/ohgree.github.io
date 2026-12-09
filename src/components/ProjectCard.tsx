@@ -31,17 +31,15 @@ export const ProjectCard = ({ project }: ProjectCardProps) => {
       <article className="border-ink bg-bone text-ink shadow-hard flex w-full flex-col gap-3 rounded-sm border-[3px] p-6">
         <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
           <h3 className="type-display text-lg leading-tight">{project.name}</h3>
-          {npm ? <span className="text-ink/70 font-mono text-[11px]">v{npm.version}</span> : null}
-          {repo?.license ? (
-            <span className="text-ink/70 font-mono text-[11px]">{repo.license}</span>
-          ) : null}
+          {npm ? <span className="text-ink/70 text-xs">v{npm.version}</span> : null}
+          {repo?.license ? <span className="text-ink/70 text-xs">{repo.license}</span> : null}
         </div>
 
         <p className="text-[15px] leading-snug font-semibold">{project.tagline}</p>
 
         <p className="text-sm leading-relaxed">{project.blurb}</p>
 
-        <div className="flex flex-wrap items-center gap-x-4 gap-y-1.5 font-mono text-xs">
+        <div className="flex flex-wrap items-center gap-x-4 gap-y-1.5 text-[13px]">
           {repo?.language ? (
             <MetaItem>
               <span
@@ -64,7 +62,7 @@ export const ProjectCard = ({ project }: ProjectCardProps) => {
           {repo ? <MetaItem>updated {relativeTime(repo.pushedAt)}</MetaItem> : null}
         </div>
 
-        <div className="flex flex-wrap items-center gap-x-4 gap-y-3 pt-2 font-mono text-xs">
+        <div className="flex flex-wrap items-center gap-x-4 gap-y-3 pt-2 text-[13px]">
           {project.links.map((link) => (
             <a
               key={link.url}
