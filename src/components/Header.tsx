@@ -129,7 +129,7 @@ export const Header = ({ profile }: HeaderProps) => {
           aria-hidden={compact}
         >
           <p className="text-ink max-w-2xl pt-6 text-base leading-relaxed font-semibold sm:text-lg">
-            The short list of what I build and maintain.
+            A short list of what I build and maintain.
           </p>
         </m.div>
       </div>

@@ -69,7 +69,7 @@
       "name": "dear-fly",
       "kind": "goofy",
       "tagline": "Password generator powered by pseudo-organic tissue.",
-      "blurb": "Pick snacks, tap the fly, and a 1,981-neuron circuit cut from the fruit fly connectome fires and types out a password. The randomness comes from your browser. The fly only changes the result.",
+      "blurb": "Pick snacks, tap the fly, and a 1,981-neuron circuit cut from the fruit fly connectome fires and types out a password.",
       "links": [
         {
           "label": "Live app",
