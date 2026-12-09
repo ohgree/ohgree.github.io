@@ -7,16 +7,16 @@ type FooterProps = {
 };
 
 export const Footer = ({ publicRepos, generatedAt }: FooterProps) => (
-  <footer className="border-base-300 flex flex-col gap-3 border-t pt-6 font-mono text-xs sm:flex-row sm:items-center sm:justify-between">
+  <footer className="border-ink flex flex-col gap-3 border-t-[3px] pt-6 font-mono text-xs sm:flex-row sm:items-center sm:justify-between">
     <a
       href="https://github.com/ohgree?tab=repositories"
       target="_blank"
       rel="noreferrer"
-      className="text-base-content/70 hover:text-primary inline-flex items-center gap-1.5 transition-colors"
+      className="text-ink hover:text-bone inline-flex items-center gap-1.5 font-semibold underline underline-offset-4 transition-colors"
     >
       all {publicRepos} public repos on GitHub
       <ArrowIcon className="size-3.5" />
     </a>
-    <p className="text-base-content/40">metadata refreshed {absoluteDate(generatedAt)}</p>
+    <p className="text-ink">metadata refreshed {absoluteDate(generatedAt)}</p>
   </footer>
 );

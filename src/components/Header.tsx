@@ -41,7 +41,7 @@ export const Header = ({ profile }: HeaderProps) => {
     <header className="sticky top-0 z-50">
       <m.div
         aria-hidden="true"
-        className="border-base-content/10 bg-base-100/85 absolute inset-0 border-b backdrop-blur-md"
+        className="border-ink bg-stage/85 absolute inset-0 border-b-[3px] backdrop-blur-md"
         initial={false}
         animate={{ opacity: compact ? 1 : 0 }}
         transition={transition}
@@ -64,7 +64,7 @@ export const Header = ({ profile }: HeaderProps) => {
           <m.img
             src={profile.avatarUrl}
             alt=""
-            className="border-base-content/10 shrink-0 rounded-full border"
+            className="border-ink shrink-0 rounded-full border-[3px]"
             loading="eager"
             initial={false}
             animate={{ width: to.avatar, height: to.avatar }}
@@ -73,7 +73,7 @@ export const Header = ({ profile }: HeaderProps) => {
 
           <div className="flex min-w-0 flex-col">
             <m.h1
-              className="truncate font-semibold tracking-tight"
+              className="type-display text-hi truncate"
               initial={false}
               animate={{ fontSize: to.name }}
               transition={transition}
@@ -83,7 +83,7 @@ export const Header = ({ profile }: HeaderProps) => {
 
             {profile.bio ? (
               <m.p
-                className="text-base-content/60 overflow-hidden text-sm"
+                className="text-ink overflow-hidden text-sm font-semibold"
                 initial={false}
                 animate={{ height: compact ? 0 : "auto", opacity: compact ? 0 : 1 }}
                 transition={transition}
@@ -100,7 +100,7 @@ export const Header = ({ profile }: HeaderProps) => {
                 href={url}
                 target="_blank"
                 rel="noreferrer"
-                className="text-base-content/70 hover:text-primary inline-flex items-center transition-colors"
+                className="text-ink hover:text-bone inline-flex items-center font-semibold transition-colors"
               >
                 <Icon />
                 <m.span
@@ -128,8 +128,8 @@ export const Header = ({ profile }: HeaderProps) => {
           transition={transition}
           aria-hidden={compact}
         >
-          <p className="text-base-content/80 max-w-2xl pt-6 text-base leading-relaxed sm:text-lg">
-            The short list of what I build and maintain. Publicly, at least.
+          <p className="text-ink max-w-2xl pt-6 text-base leading-relaxed font-semibold sm:text-lg">
+            The short list of what I build and maintain.
           </p>
         </m.div>
       </div>

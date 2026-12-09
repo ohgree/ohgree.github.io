@@ -11,9 +11,6 @@ importers:
       clsx:
         specifier: ^2.1.1
         version: 2.1.1
-      dom-cutout:
-        specifier: ^0.4.0
-        version: 0.4.0(react@19.2.8)
       motion:
         specifier: ^12.43.0
         version: 12.43.0(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
@@ -42,9 +39,6 @@ importers:
       '@vitejs/plugin-react':
         specifier: ^6.0.5
         version: 6.0.5(vite@8.2.0(@types/node@26.1.2)(jiti@2.7.0))
-      daisyui:
-        specifier: ^5.7.9
-        version: 5.7.9
       eslint-plugin-better-tailwindcss:
         specifier: ^4.7.0
         version: 4.7.0(oxlint@1.76.0)(tailwindcss@4.3.3)(typescript@7.0.2)
@@ -718,20 +712,9 @@ packages:
   csstype@3.2.3:
     resolution: {integrity: sha512-z1HGKcYy2xA8AGQfwrn0PAy+PB7X/GSj3UVJW9qKyn43xWa+gl5nXmU4qqLMRzWVLFC8KusUX8T/0kCiOYpAIQ==}
 
-  daisyui@5.7.9:
-    resolution: {integrity: sha512-oPL7yddYPQrMsDmYtxNqPGBYc+gqm14GTwu7cDxAaUq0bPg5ZcaeR/DVMgSwgo26InVn8AECbUBUCK0rMs96Kg==}
-
   detect-libc@2.1.2:
     resolution: {integrity: sha512-Btj2BOOO83o3WyH59e8MgXsxEQVcarkUOpEYrubB0urwnN10yQ364rsiByU11nZlqWYZm05i/of7io4mzihBtQ==}
     engines: {node: '>=8'}
-
-  dom-cutout@0.4.0:
-    resolution: {integrity: sha512-oU9hu54mWzVS/ly83LM5Nu7Gi2nasU8PSVlZI4SPuaetWhRxI2JeeXZ4tuR84sUipYRnH+sImX+QJ6oHG/YrtQ==}
-    peerDependencies:
-      react: '>=18'
-    peerDependenciesMeta:
-      react:
-        optional: true
 
   enhanced-resolve@5.24.5:
     resolution: {integrity: sha512-L1l8TNvomm6UVW5B253AGxQagSQr+vGwhMlrrfRS2qmhx46AMpMVJKQYLvWYbysTMY8VoicOvzHzoHMbyzB+4A==}
@@ -1534,13 +1517,7 @@ snapshots:
 
   csstype@3.2.3: {}
 
-  daisyui@5.7.9: {}
-
   detect-libc@2.1.2: {}
-
-  dom-cutout@0.4.0(react@19.2.8):
-    optionalDependencies:
-      react: 19.2.8
 
   enhanced-resolve@5.24.5:
     dependencies:

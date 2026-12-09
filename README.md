@@ -5,7 +5,7 @@
 
 An index of the packages, apps, and services I build and maintain.
 
-Stack: React 19, Vite, TypeScript, Tailwind CSS 4 (daisyUI token layer), oxlint + oxfmt.
+Stack: React 19, Vite, TypeScript, Tailwind CSS 4, oxlint + oxfmt.
 
 ## Adding a project
 
@@ -17,7 +17,7 @@ an entry and the rest — stars, language, license, npm version, weekly download
 {
   "slug": "my-thing",
   "name": "my-thing",
-  "kind": "package", // package | app | service | tool
+  "kind": "package", // package | app | service | tool | goofy
   "repo": "my-thing", // repo name under the owner, or omit
   "npm": "my-thing", // npm package name, or omit
   "tagline": "One line on what it is.",
@@ -26,7 +26,7 @@ an entry and the rest — stars, language, license, npm version, weekly download
 }
 ```
 
-Sections appear in `package → app → service → tool` order, and empty ones are skipped.
+Sections appear in `package → app → service → tool → goofy` order, and empty ones are skipped.
 
 ## How the data works
 

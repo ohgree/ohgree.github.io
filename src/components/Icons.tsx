@@ -35,9 +35,9 @@ export const ChevronIcon = ({ className = base }: IconProps) => (
     viewBox="0 0 16 16"
     fill="none"
     stroke="currentColor"
-    strokeWidth="1.8"
-    strokeLinecap="round"
-    strokeLinejoin="round"
+    strokeWidth="3"
+    strokeLinecap="square"
+    strokeLinejoin="miter"
     aria-hidden="true"
   >
     <path d="m4 6.5 4 4 4-4" />

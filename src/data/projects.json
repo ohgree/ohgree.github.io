@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-07-31T08:09:56.942Z",
+  "generatedAt": "2026-12-09T13:55:36.632Z",
   "profile": {
     "login": "ohgree",
     "name": "MJ Shin",
     "bio": "I make cool stuff look cooler",
     "location": "Seoul, Republic of Korea",
     "avatarUrl": "https://avatars.githubusercontent.com/u/7628805?v=4&s=160",
-    "publicRepos": 42
+    "publicRepos": 44
   },
   "projects": [
     {
@@ -24,19 +24,19 @@
       "repo": {
         "nameWithOwner": "ohgree/dom-cutout",
         "url": "https://github.com/ohgree/dom-cutout",
-        "stars": 1,
+        "stars": 2,
         "forks": 0,
         "language": "TypeScript",
         "license": "MIT",
         "topics": ["badge", "css-mask", "cutout", "mask", "react", "svg", "zero-dependency"],
-        "pushedAt": "2026-07-31T03:06:35Z",
+        "pushedAt": "2026-08-13T07:28:50Z",
         "createdAt": "2026-07-30T04:15:09Z"
       },
       "npm": {
         "name": "dom-cutout",
-        "version": "0.2.2",
+        "version": "0.4.0",
         "url": "https://www.npmjs.com/package/dom-cutout",
-        "weeklyDownloads": null
+        "weeklyDownloads": 30
       }
     },
     {
@@ -61,6 +61,38 @@
         "topics": [],
         "pushedAt": "2026-01-14T01:48:47Z",
         "createdAt": "2026-01-06T04:24:54Z"
+      },
+      "npm": null
+    },
+    {
+      "slug": "dear-fly",
+      "name": "dear-fly",
+      "kind": "goofy",
+      "tagline": "Password generator powered by pseudo-organic tissue.",
+      "blurb": "Pick snacks, tap the fly, and a 1,981-neuron circuit cut from the fruit fly connectome fires and types out a password. The randomness comes from your browser. The fly only changes the result.",
+      "links": [
+        {
+          "label": "Live app",
+          "url": "https://ohgree.dev/dear-fly/"
+        }
+      ],
+      "repo": {
+        "nameWithOwner": "ohgree/dear-fly",
+        "url": "https://github.com/ohgree/dear-fly",
+        "stars": 0,
+        "forks": 0,
+        "language": "TypeScript",
+        "license": "MIT",
+        "topics": [
+          "connectome",
+          "flywire",
+          "fruit-fly",
+          "password-generator",
+          "react-three-fiber",
+          "threejs"
+        ],
+        "pushedAt": "2026-12-09T13:49:39Z",
+        "createdAt": "2026-12-09T06:16:01Z"
       },
       "npm": null
     }

@@ -19,6 +19,15 @@
       "tagline": "Posture monitoring in the browser, driven by your webcam.",
       "blurb": "Tracks 33 body landmarks with MediaPipe Pose and calls out leaning, screen-crowding, and slouching as it happens, with adjustable thresholds and per-session stats. Every frame is processed locally, so no video leaves the machine.",
       "links": [{ "label": "Live app", "url": "https://backtrack-app.vercel.app" }]
+    },
+    {
+      "slug": "dear-fly",
+      "name": "dear-fly",
+      "kind": "goofy",
+      "repo": "dear-fly",
+      "tagline": "Password generator powered by pseudo-organic tissue.",
+      "blurb": "Pick snacks, tap the fly, and a 1,981-neuron circuit cut from the fruit fly connectome fires and types out a password. The randomness comes from your browser. The fly only changes the result.",
+      "links": [{ "label": "Live app", "url": "https://ohgree.dev/dear-fly/" }]
     }
   ]
 }

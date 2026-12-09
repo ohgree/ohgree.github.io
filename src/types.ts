@@ -1,4 +1,4 @@
-export type ProjectKind = "package" | "app" | "service" | "tool";
+export type ProjectKind = "package" | "app" | "service" | "tool" | "goofy";
 
 export type ProjectLink = {
   label: string;

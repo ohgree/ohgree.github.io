@@ -11,9 +11,10 @@ const KIND_LABELS: Record<ProjectKind, string> = {
   app: "Apps",
   service: "Services",
   tool: "Tools",
+  goofy: "Goofy stuff",
 };
 
-const KIND_ORDER: ProjectKind[] = ["package", "app", "service", "tool"];
+const KIND_ORDER: ProjectKind[] = ["package", "app", "service", "tool", "goofy"];
 
 export const App = () => {
   const { profile, projects, generatedAt } = useProjectIndex();
@@ -42,7 +43,7 @@ export const App = () => {
         <main className="flex flex-col gap-12">
           {groups.map((group) => (
             <section key={group.kind} className="flex flex-col gap-5">
-              <h2 className="text-base-content/40 font-mono text-xs tracking-[0.18em] uppercase">
+              <h2 className="text-ink font-mono text-xs font-semibold tracking-[0.18em] uppercase">
                 {KIND_LABELS[group.kind]}
               </h2>
               <div className="flex flex-col gap-5">
