@@ -29,21 +29,6 @@ export const StarIcon = ({ className = base }: IconProps) => (
   </svg>
 );
 
-export const ChevronIcon = ({ className = base }: IconProps) => (
-  <svg
-    className={className}
-    viewBox="0 0 16 16"
-    fill="none"
-    stroke="currentColor"
-    strokeWidth="3"
-    strokeLinecap="square"
-    strokeLinejoin="miter"
-    aria-hidden="true"
-  >
-    <path d="m4 6.5 4 4 4-4" />
-  </svg>
-);
-
 export const ArrowIcon = ({ className = base }: IconProps) => (
   <svg
     className={className}

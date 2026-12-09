@@ -26,7 +26,7 @@ export const App = () => {
 
   return (
     // Scroll floor: the page always overflows the viewport by at least 1rem, so even after a
-    // document shrink (header compacting, a card collapsing) maxScroll stays above the compact
+    // document shrink (header compacting) maxScroll stays above the compact
     // threshold and the browser clamp can never re-expand the header on its own.
     <div className="flex min-h-[calc(100dvh+1rem)] flex-col">
       <Header profile={profile} />

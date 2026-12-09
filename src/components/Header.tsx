@@ -19,7 +19,7 @@ const COMPACT = { avatar: 32, name: "0.875rem" };
 // Sticky, with natural content height: the paddings and the expanded-only block animate, so the
 // header's height animates with them — nothing is declared or measured. Resizing in flow is safe
 // because the scroll floor in App keeps maxScroll above COMPACT_AT in every state, so no document
-// shrink (this header compacting, a card collapsing) can clamp scrollY back across the threshold
+// shrink (this header compacting) can clamp scrollY back across the threshold
 // and re-expand the header on its own.
 export const Header = ({ profile }: HeaderProps) => {
   const { scrollY } = useScroll();
