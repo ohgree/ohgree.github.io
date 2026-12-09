@@ -14,7 +14,7 @@
       "name": "dom-cutout",
       "kind": "package",
       "tagline": "Cut the silhouette of one DOM element out of another, following its real contour.",
-      "blurb": "The punch-through badge you've seen on avatar status dots, except nothing is pre-baked. It measures the live DOM, so any overlay shape, size, or position works, and SVG glyphs get traced contour-for-contour rather than boxed.",
+      "blurb": "The punch-through badge you've seen on avatar status dots, except nothing is pre-baked.",
       "links": [
         {
           "label": "Docs & demo",
